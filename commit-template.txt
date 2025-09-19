@@ -1,0 +1,24 @@
+# type(optional scope): description
+
+# Types possibles :
+  # feat     : Ajout d'une nouvelle fonctionnalité
+  # fix      : Correction d’un bug
+  # docs     : Modifications de la documentation uniquement
+  # style    : Modifications de style (formatage, espaces, points-virgules, etc.) sans changement de logique
+  # refactor : Refactorisation du code sans modification de comportement ni correction de bug
+  # test     : Ajout ou modification de tests, sans impact sur le code applicatif
+  # chore    : Tâches diverses ne modifiant pas le code source (mise à jour de dépendances, configuration, etc.)
+  # build    : Modifications liées au système de build, CI/CD, dépendances, ou versioning
+
+# scope (optionnel) : le module ou composant concerné (ex: auth, form, workflow)
+
+# subject : une ligne courte et impérative décrivant le changement (max 72 caractères)
+  # Exemple : feat(auth): add JWT token generation
+
+# body (optionnel) : description plus détaillée du changement, si nécessaire
+  # - Pourquoi ce changement a été fait ?
+  # - Quel problème résout-il ?
+  # - Quelles conséquences ou impacts ?
+
+# footer (optionnel) : informations additionnelles comme les issues liées
+  # Exemple : Closes #123
